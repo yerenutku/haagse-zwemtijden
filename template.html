@@ -149,7 +149,8 @@ body { margin: 0; }
 .wrap { padding-top: max(20px, env(safe-area-inset-top)); padding-bottom: max(48px, env(safe-area-inset-bottom)); }
 .fhead { display: flex; align-items: center; gap: 10px; width: 100%; font: inherit; color: var(--fg); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
 .fhead .ft { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
-.fhead .fs { flex: 1; min-width: 0; font-size: 0.85rem; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > *, .filters, .fbody, .frow, .chips { min-width: 0; }
+.fhead .fs { flex: 1 1 0; width: 0; min-width: 0; font-size: 0.85rem; line-height: 1.3; color: var(--fg); overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; }
 .fhead .chev { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; background: var(--bg); transition: transform 0.2s ease; }
 .fhead[aria-expanded="true"] .chev { transform: rotate(180deg); }
 .fhead[aria-expanded="true"] .fs { visibility: hidden; }
